@@ -1,1 +1,1 @@
-Niveles interesantes de "Overthewire: Bandit" documentados.
+Niveles interesantes de "Overthewire" documentados.
